@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "_id": "7i29833l5tuvayjy0ogqkg",
+      "name": "antoprincy",
+      "email": "antoprincy628@gmail.com",
+      "password": "$2a$10$gaV.ICShERteJ0dWVDmUbe.0rqeI6IJ3K/y02NBvvEC13A277H4dO",
+      "carbonSaved": 0,
+      "projectsCompleted": 0,
+      "createdAt": "2026-07-18T16:57:09.060Z",
+      "updatedAt": "2026-07-18T16:57:09.060Z"
+    }
+  ],
+  "wasteMaterials": []
+}
